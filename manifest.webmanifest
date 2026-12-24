@@ -1,0 +1,20 @@
+{
+  "name": "Chill Yol",
+  "short_name": "Chill Yol",
+  "description": "Kendi şarkını aç, sahil yolunda sakin sakin sür.",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#1a1220",
+  "theme_color": "#1a1220",
+  "categories": ["games"],
+  "icons": [
+    { "src": "simge-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "simge-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "simge-maske-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
