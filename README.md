@@ -1,4 +1,4 @@
-# Chill Yol
+# Konya Yolu
 
 Kendi şarkını aç, sahil yolunda sakin sakin sür. Telefonda oynanan 3D sürüş oyunu.
 
